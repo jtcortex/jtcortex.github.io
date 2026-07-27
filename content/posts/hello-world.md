@@ -1,7 +1,7 @@
 +++
 title = "Hello World"
 date = 2026-08-01
-description = "First post on a quiet tech blog: Catppuccin Mocha, IBM Plex, green accent."
+description = "First post on a quiet tech blog: Catppuccin Mocha, IBM Plex, green accent colors."
 [taxonomies]
 categories = ["Meta"]
 tags = ["zola", "blog"]

@@ -1,4 +1,4 @@
-base_url = "https://jtcortex.github.io"
+base_url = "https://jtcortex.github.io/"
 title = "Cortex Research"
 description = "A clean technical blog"
 default_language = "en"
